@@ -1,0 +1,13 @@
+{
+    "total_vehicles": 14,
+    "dominant_flow": "east-west",
+    "congestion_level": "low",
+    "anomalies_detected": true,
+    "anomaly_description": "A large public transport vehicle is performing a slow traversal across the intersection center, creating a temporary lane obstruction.",
+    "straight": 4,
+    "left_turn": 1,
+    "right_turn": 2,
+    "stationary": 7,
+    "counting_confidence": 0.88,
+    "summary": "Intersection shows moderate activity with a dominant eastbound flow. Seven vehicles are stationary at the signals, and a large bus is completing a maneuver."
+}

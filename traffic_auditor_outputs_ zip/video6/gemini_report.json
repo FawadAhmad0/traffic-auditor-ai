@@ -1,0 +1,13 @@
+{
+    "total_vehicles": 6,
+    "dominant_flow": "east-west",
+    "congestion_level": "low",
+    "anomalies_detected": false,
+    "anomaly_description": null,
+    "straight": 1,
+    "left_turn": 0,
+    "right_turn": 0,
+    "stationary": 5,
+    "counting_confidence": 0.88,
+    "summary": "The intersection shows low traffic activity with five stationary vehicles and one vehicle actively traversing the junction. Flow is predominantly east-west based on current motion vectors."
+}

@@ -1,0 +1,13 @@
+{
+    "total_vehicles": 49,
+    "dominant_flow": "north-south",
+    "congestion_level": "medium",
+    "anomalies_detected": false,
+    "anomaly_description": null,
+    "straight": 81,
+    "left_turn": 32,
+    "right_turn": 11,
+    "stationary": 66,
+    "counting_confidence": 0.92,
+    "summary": "The intersection displays steady traffic flow with a north-south bias, characterized by a significant presence of motorcycles and passenger vehicles. Current congestion levels are moderate, with smooth transitions through the intersection signal cycles."
+}
